@@ -19,3 +19,6 @@ In Statocles, the layout is the wrapper around whatever content a particular pag
 1. Take a look at the files included with the theme and see which ones to pull from.
 1. Diff the pertinent files to find the common header/footer/sidebar.  Vim can diff up to four files at once, and `C-w =` will set all Vim windows to the same width.
 1. Extract the parts per the bullets above.
+1. Add `<%= content %>` where the main page content should go.
+
+TODO next: extract partials into `site/`
