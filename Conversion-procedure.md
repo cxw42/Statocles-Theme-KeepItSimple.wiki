@@ -1,6 +1,14 @@
-This will eventually hold notes on how I converted the theme, for the sake of converting other themes from styleshout.
+These are my notes on how I converted the theme, for the sake of converting other themes from styleshout.
 
-Note: `theme/layout/default.html.ep` is the default layout for pages.  [S::App::Basic](https://metacpan.org/source/PREACTION/Statocles-0.093/lib/Statocles/App/Basic.pm#L8) composes `S::App::Role::Store`.  That role [refers to](https://metacpan.org/source/Statocles::App::Role::Store#L69) `layout.html`.  Then, code [here](https://metacpan.org/source/Statocles::Site#L743) converts `layout.html` into `qw(layout default.html)`.
+## How Statocles works
+
+### Default layout
+
+`theme/layout/default.html.ep` is the default layout for pages.  [S::App::Basic](https://metacpan.org/source/PREACTION/Statocles-0.093/lib/Statocles/App/Basic.pm#L8) composes `S::App::Role::Store`.  That role [refers to](https://metacpan.org/source/Statocles::App::Role::Store#L69) `layout.html`.  Then, code [here](https://metacpan.org/source/Statocles::Site#L743) converts `layout.html` into `qw(layout default.html)`.
+
+### Theme assets
+
+Any file in a theme that doesn't end in `.ep` will probably be copied as-is into the site's theme directory.  [This](https://metacpan.org/source/PREACTION/Statocles-0.093/lib/Statocles/App/Role/Store.pm#L56) pulls the files, and then [this](https://metacpan.org/source/PREACTION/Statocles-0.093/lib/Statocles/Theme.pm#L247) filters out the `/\.ep$/` files.
 
 ## Basics
 
