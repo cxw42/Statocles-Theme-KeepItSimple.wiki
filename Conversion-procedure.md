@@ -2,6 +2,20 @@ This will eventually hold notes on how I converted the theme, for the sake of co
 
 Note: `theme/layout/default.html.ep` is the default layout for pages.  [S::App::Basic](https://metacpan.org/source/PREACTION/Statocles-0.093/lib/Statocles/App/Basic.pm#L8) composes `S::App::Role::Store`.  That role [refers to](https://metacpan.org/source/Statocles::App::Role::Store#L69) `layout.html`.  Then, code [here](https://metacpan.org/source/Statocles::Site#L743) converts `layout.html` into `qw(layout default.html)`.
 
+## Basics
+
 1. Download, unzip, and commit the initial state
 1. Add `.editorconfig`
 1. Regularize whitespace: `wtf -i -E lf -x 3 -v readme.txt` (using https://github.com/dlenski/wtf)
+
+## Extract the layout
+
+In Statocles, the layout is the wrapper around whatever content a particular page may include.  The three default layouts are:
+
+- `blank.html.ep`: no visible header, footer, or sidebar
+- `full-width.html.ep`: No visible sidebar
+- `default.html.ep`: Visible header, footer, and sidebar
+
+1. Take a look at the files included with the theme and see which ones to pull from.
+1. Diff the pertinent files to find the common header/footer/sidebar.  Vim can diff up to four files at once, and `C-w =` will set all Vim windows to the same width.
+1. Extract the parts per the bullets above.
