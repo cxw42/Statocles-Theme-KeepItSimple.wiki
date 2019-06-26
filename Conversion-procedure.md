@@ -41,5 +41,8 @@ In Statocles, the layout is the wrapper around whatever content a particular pag
 1. In each layout, replace those contents with `%= include site/head_common.html.ep`
 1. Edit `site/head_common.html.ep` alongside the default Statocles theme's `site/default.html.ep`
     - Replace `title`, `meta`, and `link` tags in the theme with the corresponding tag-generation code from the default theme.
+1. `layout/default.html.ep`: Move the sidebar code into `site/sidebar.html.ep`, and add `%= include site/sidebar.html.ep`
+1. `layout/default.html.ep`: Move the footer code into `site/footer.html.ep`, and add `%= include site/footer.html.ep`.
+1. In `layout/full-width.html.ep`, replace the footer code with `%= include site/footer.html.ep`
 
 TODO continue extracting partials
