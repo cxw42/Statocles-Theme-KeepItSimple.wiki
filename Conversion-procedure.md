@@ -1,5 +1,10 @@
 These are my notes on how I converted the theme, for the sake of converting other themes from styleshout.
 
+## Installing
+
+- `cpanm Statocles`
+- Install https://github.com/vim-scripts/mojo.vim in Vim
+
 ## How Statocles works
 
 ### Default layout
@@ -30,4 +35,11 @@ In Statocles, the layout is the wrapper around whatever content a particular pag
 1. Extract the parts per the bullets above.
 1. Add `<%= content %>` where the main page content should go.  (Or `% content`, which trims trailing whitespace.)
 
-TODO next: extract partials into `site/`
+### Extract partials into `site/`
+
+1. Copy the contents of `<head>` into `site/head_common.html.ep`
+1. In each layout, replace those contents with `%= include site/head_common.html.ep`
+1. Edit `site/head_common.html.ep` alongside the default Statocles theme's `site/default.html.ep`
+    - Replace `title`, `meta`, and `link` tags in the theme with the corresponding tag-generation code from the default theme.
+
+TODO continue extracting partials
