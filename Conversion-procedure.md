@@ -35,14 +35,26 @@ In Statocles, the layout is the wrapper around whatever content a particular pag
 1. Extract the parts per the bullets above.
 1. Add `<%= content %>` where the main page content should go.  (Or `% content`, which trims trailing whitespace.)
 
-### Extract partials into `site/`
+## Extract partials into `site/`
 
 1. Copy the contents of `<head>` into `site/head_common.html.ep`
-1. In each layout, replace those contents with `%= include site/head_common.html.ep`
+1. In each layout, replace those contents with `%= include 'site/head_common.html.ep'`
 1. Edit `site/head_common.html.ep` alongside the default Statocles theme's `site/default.html.ep`
     - Replace `title`, `meta`, and `link` tags in the theme with the corresponding tag-generation code from the default theme.
-1. `layout/default.html.ep`: Move the sidebar code into `site/sidebar.html.ep`, and add `%= include site/sidebar.html.ep`
-1. `layout/default.html.ep`: Move the footer code into `site/footer.html.ep`, and add `%= include site/footer.html.ep`.
-1. In `layout/full-width.html.ep`, replace the footer code with `%= include site/footer.html.ep`
+1. `layout/default.html.ep`: Move the sidebar code into `site/sidebar.html.ep`, and add `%= include 'site/sidebar.html.ep'`
+1. `layout/default.html.ep`: Move the footer code into `site/footer.html.ep`, and add `%= include 'site/footer.html.ep'`.
+1. In `layout/full-width.html.ep`, replace the footer code with `%= include 'site/footer.html.ep'`
 
+## Initial test
+
+At this point, I decided to try it.
+
+1. `statocles create test`
+1. Copy all of the new theme files into `test/theme`
+1. `cd test`
+1. `statocles build && statocles daemon` - repeat until errors fixed.
+    - For some reason, I had to copy `theme/layout/default.html.ep` into `theme/layout.html.ep`.  I'm not sure why.  The error message was `ERROR: Template "layout.html.ep" does not exist in theme directory ".../test/theme", and I got a pointer to this workaround from <http://preaction.me/statocles/pod/Statocles/Help/Upgrading/source.html>.
+    - I had to change the CSS paths from `css/...` to `/theme/css/...`.
+
+And it looks vaguely like it should! :)
 TODO continue extracting partials
