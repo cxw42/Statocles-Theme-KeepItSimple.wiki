@@ -50,7 +50,7 @@ In Statocles, the layout is the wrapper around whatever content a particular pag
 At this point, I decided to try it.
 
 1. `statocles create test`
-1. Copy all of the new theme files into `test/theme`
+1. Copy all of the new theme files into `test/theme`, overwriting whatever is already there
 1. `cd test`
 1. `statocles build && statocles daemon` - repeat until errors fixed.
     - For some reason, I had to copy `theme/layout/default.html.ep` into `theme/layout.html.ep`.  I'm not sure why.  The error message was `ERROR: Template "layout.html.ep" does not exist in theme directory ".../test/theme", and I got a pointer to this workaround from <http://preaction.me/statocles/pod/Statocles/Help/Upgrading/source.html>.
@@ -58,3 +58,7 @@ At this point, I decided to try it.
 
 And it looks vaguely like it should! :)
 TODO continue extracting partials
+
+## Blog
+
+1. Figure out which are the blog and blog-post pages.  For Keep It Simple, the blog is `blog.html` and each article is `single.html`.
