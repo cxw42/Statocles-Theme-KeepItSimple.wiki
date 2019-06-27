@@ -10,6 +10,7 @@ Gitment - https://imsun.github.io/gitment/
  - RW for users with GitHub accounts
  - Requires that the frontend have OAuth information, which may be a security concern.
  - Does have a "post new comment if logged in" widget.  Could that be iframed into a GitHub comments site?
+ - Editor: https://github.com/imsun/gitment/blob/master/src/theme/default.js#L204
 
 Staticman - https://staticman.net/docs/
 
