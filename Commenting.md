@@ -4,6 +4,7 @@ GitHub comments - http://donw.io/post/github-comments/
 
  - RO (currently)
  - Maybe iframe the post-comment widget from Gitment to permit GitHub account-holders to comment?
+   - E.g., https://github.com/azu/github-issue-widget
 
 Gitment - https://imsun.github.io/gitment/
 
