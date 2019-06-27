@@ -1,8 +1,15 @@
 Various options for static sites - https://darekkay.com/blog/static-site-comments/
 
-GitHub comments - http://donw.io/post/github-comments/ (RO)
+GitHub comments - http://donw.io/post/github-comments/
 
-Gitment - https://imsun.github.io/gitment/ (RW for users with GitHub accounts)
+ - RO (currently)
+ - Maybe iframe the post-comment widget from Gitment to permit GitHub account-holders to comment?
+
+Gitment - https://imsun.github.io/gitment/
+
+ - RW for users with GitHub accounts
+ - Requires that the frontend have OAuth information, which may be a security concern.
+ - Does have a "post new comment if logged in" widget.  Could that be iframed into a GitHub comments site?
 
 Staticman - https://staticman.net/docs/
 
