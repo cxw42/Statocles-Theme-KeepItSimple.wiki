@@ -62,3 +62,6 @@ TODO continue extracting partials
 ## Blog
 
 1. Figure out which are the blog and blog-post pages.  For Keep It Simple, the blog is `blog.html` and each article is `single.html`.
+1. Copy those to `blog/index.html.ep` and `blog/post.html.ep`, respectively.  **TODO** Update to add `%include`
+1. Copy from the Statocles default theme into `blog/` `index.atom.ep` and `index.rss.ep`.
+
