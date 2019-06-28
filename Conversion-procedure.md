@@ -39,6 +39,8 @@ In Statocles, the layout is the wrapper around whatever content a particular pag
 
 1. Copy the contents of `<head>` into `site/head_common.html.ep`
 1. In each layout, replace those contents with `%= include 'site/head_common.html.ep'`
+    - Remember that it's `%= include`, not `% include`.
+
 1. Edit `site/head_common.html.ep` alongside the default Statocles theme's `site/default.html.ep`
     - Replace `title`, `meta`, and `link` tags in the theme with the corresponding tag-generation code from the default theme.
 1. `layout/default.html.ep`: Move the sidebar code into `site/sidebar.html.ep`, and add `%= include 'site/sidebar.html.ep'`
@@ -76,4 +78,7 @@ Now put in the EP information:
 
 ## More good stuff
 
-1. Move the `<nav>` element from `layout/default.html.ep` into a partial `site/nav.html.ep`.
+1. Move the `<nav>` element from `layout/default.html.ep` into a partial `site/nav.html.ep`.  Merge in the navbar Perl code from the default theme's `layout/default.html.ep`.
+1. Likewise for `layout/fullwidth.html.ep`
+
+TODO `site/sidebar.html.ep` - use `%= content 'foo'` to pull page-specific information
