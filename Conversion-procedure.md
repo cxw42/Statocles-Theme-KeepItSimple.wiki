@@ -54,6 +54,7 @@ At this point, I decided to try it.
 1. `cd test`
 1. `statocles build && statocles daemon` - repeat until errors fixed.
     - For some reason, I had to copy `theme/layout/default.html.ep` into `theme/layout.html.ep`.  I'm not sure why.  The error message was `ERROR: Template "layout.html.ep" does not exist in theme directory ".../test/theme", and I got a pointer to this workaround from <http://preaction.me/statocles/pod/Statocles/Help/Upgrading/source.html>.
+    - If I only copy the directories, and not the files, into `theme/`, I don't get that error.
     - I had to change the CSS paths from `css/...` to `/theme/css/...`.
 
 And it looks vaguely like it should! :)
@@ -68,3 +69,11 @@ TODO continue extracting partials
 1. Remove from `blog/post.html.ep` the lines from the line matching the first line after `%= content` in `layout/default.html.ep` to the end.  In my case, that was from `-- main End --` to the end.
 1. Do likewise for `blog/index.html.ep`.
 
+Now put in the EP information:
+
+1. Copy the Perl code from the default theme's `post.html.ep` into the appropriate places in the new theme's `post.html.ep`
+1. Likewise for `blog/index.html.ep`
+
+## More good stuff
+
+1. Move the `<nav>` element from `layout/default.html.ep` into a partial `site/nav.html.ep`.
