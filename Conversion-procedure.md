@@ -61,7 +61,10 @@ TODO continue extracting partials
 
 ## Blog
 
-1. Figure out which are the blog and blog-post pages.  For Keep It Simple, the blog is `blog.html` and each article is `single.html`.
-1. Copy those to `blog/index.html.ep` and `blog/post.html.ep`, respectively.  **TODO** Update to add `%include`
 1. Copy from the Statocles default theme into `blog/` `index.atom.ep` and `index.rss.ep`.
+1. Figure out which are the blog and blog-post pages.  For Keep It Simple, the blog is `blog.html` and each article is `single.html`.
+1. Copy those to `blog/index.html.ep` and `blog/post.html.ep`, respectively.
+1. Remove from `blog/post.html.ep` the lines from the top of the file to the line matching the last line before `%= content` in `layout/default.html.ep`.  In my case, that was to and including the `<div id="main">` line.
+1. Remove from `blog/post.html.ep` the lines from the line matching the first line after `%= content` in `layout/default.html.ep` to the end.  In my case, that was from `-- main End --` to the end.
+1. Do likewise for `blog/index.html.ep`.
 
