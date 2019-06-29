@@ -74,8 +74,8 @@ TODO continue extracting partials
 
 Now put in the EP information:
 
-1. Copy the Perl code from the default theme's `post.html.ep` into the appropriate places in the new theme's `post.html.ep`
-1. Likewise for `blog/index.html.ep`
+1. Copy the Perl code from the default theme's `post.html.ep` into the appropriate places in the new theme's `post.html.ep`.  This is the content for an individual blog post.
+1. Likewise for `blog/index.html.ep`.  This is the content for any listing of multiple blog posts, e.g., the main blog page or a tag-specific page.
 
 ## More good stuff
 
