@@ -46,6 +46,7 @@ In Statocles, the layout is the wrapper around whatever content a particular pag
 1. `layout/default.html.ep`: Move the sidebar code into `site/sidebar.html.ep`, and add `%= include 'site/sidebar.html.ep'`
 1. `layout/default.html.ep`: Move the footer code into `site/footer.html.ep`, and add `%= include 'site/footer.html.ep'`.
 1. In `layout/full-width.html.ep`, replace the footer code with `%= include 'site/footer.html.ep'`
+1. **Edit** In each layout file, make sure the `<h1>` links to `/index.html` rather than `index.html`, since each blog post is its own directory with its own `index.html`.
 
 ## Initial test
 
@@ -80,5 +81,5 @@ Now put in the EP information:
 
 1. Move the `<nav>` element from `layout/default.html.ep` into a partial `site/nav.html.ep`.  Merge in the navbar Perl code from the default theme's `layout/default.html.ep`.
 1. Likewise for `layout/fullwidth.html.ep`
+1. The `content tags => ...` block defines the tags that are later used by `site/sidebar.html.ep`.  In `blog/post.html.ep`, use `$self->tags` for this post's tags.  In `blog/index.html.ep`, use `$app->tags` for all known tags.
 
-TODO `site/sidebar.html.ep` - use `%= content 'foo'` to pull page-specific information
