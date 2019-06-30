@@ -94,4 +94,7 @@ Now put in the EP information:
 
   sets the `$link->href` fields to the given links, but the `$link->title` fields are `undef`.
 
+## Escaping
+
 - In Statocles, `%=` substitutes literally, and `%==` HTML-escapes.  I can't find this documented in the POD, but it is [here](http://preaction.me/statocles/docs/theme/), in section "Template Values".
+- If you need to escape in Perl code, use `_escape()`.  I can't find this documented, but it is [here](https://metacpan.org/source/SRI/Mojolicious-8.18/lib/Mojo/Template.pm#L148) in Mojo::Template.
