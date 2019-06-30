@@ -98,3 +98,4 @@ Now put in the EP information:
 
 - In Statocles, `%=` substitutes literally, and `%==` HTML-escapes.  I can't find this documented in the POD, but it is [here](http://preaction.me/statocles/docs/theme/), in section "Template Values".
 - If you need to escape in Perl code, use `_escape()`.  I can't find this documented, but it is [here](https://metacpan.org/source/SRI/Mojolicious-8.18/lib/Mojo/Template.pm#L148) in Mojo::Template.
+- In order to check the effect of escaping, you have to View Source.  Looking at an element in the Inspector will show you the de-escaped element, if it was escaped in the first place.
