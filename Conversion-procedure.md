@@ -83,3 +83,15 @@ Now put in the EP information:
 1. Likewise for `layout/fullwidth.html.ep`
 1. The `content tags => ...` block defines the tags that are later used by `site/sidebar.html.ep`.  In `blog/post.html.ep`, use `$self->tags` for this post's tags.  In `blog/index.html.ep`, use `$app->tags` for all known tags.
 
+## Caveats
+
+- When using a variable, make sure it has a value first.  For example, in a blog post,
+
+      links:
+        crosspost:
+          - https://example.com/1
+          - https://example.com/2
+
+  sets the `$link->href` fields to the given links, but the `$link->title` fields are `undef`.
+
+- In Statocles, `%=` substitutes literally, and `%==` HTML-escapes.  I can't find this documented in the POD, but it is [here](http://preaction.me/statocles/docs/theme/), in section "Template Values".
