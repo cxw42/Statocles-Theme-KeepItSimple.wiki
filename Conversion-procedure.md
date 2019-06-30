@@ -81,7 +81,7 @@ Now put in the EP information:
 
 1. Move the `<nav>` element from `layout/default.html.ep` into a partial `site/nav.html.ep`.  Merge in the navbar Perl code from the default theme's `layout/default.html.ep`.
 1. Likewise for `layout/fullwidth.html.ep`
-1. The `content tags => ...` block defines the tags that are later used by `site/sidebar.html.ep`.  In `blog/post.html.ep`, use `$self->tags` for this post's tags.  In `blog/index.html.ep`, use `$app->tags` for all known tags.
+1. The `content tags => ...` block defines the tags that are later used by `site/sidebar.html.ep`.  See implementation [here](https://metacpan.org/source/PREACTION/Statocles-0.093/lib/Statocles/Template.pm#L162).  In `blog/post.html.ep`, use `$self->tags` for this post's tags.  In `blog/index.html.ep`, use `$app->tags` for all known tags.
 
 ## Caveats
 
